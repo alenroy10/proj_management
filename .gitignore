@@ -1,0 +1,10 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyc.*
+.venv/
+.env
+.next/
+node_modules/
+dist/
+coverage/
